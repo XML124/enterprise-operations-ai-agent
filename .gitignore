@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+
+# Python cache and build files
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.egg-info/
+
+# Testing and linting cache
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# macOS system files
+.DS_Store
